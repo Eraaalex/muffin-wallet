@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: muffin-config
+data:
+  SPRING_DATASOURCE_URL: "jdbc:postgresql://192.168.1.34:5432/muffin_wallet"
+  SERVER_PORT: "8080"
+  SPRINGDOC_SWAGGER_UI_USE_ROOT_PATH: "true"
+  SPRING_PROFILES_ACTIVE: "prod"

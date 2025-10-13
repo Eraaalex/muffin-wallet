@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: muffin-pod-demo
+  labels:
+    app: muffin-wallet-demo
+spec:
+  containers:
+    - name: app
+      image: eralex/muffin-wallet:1.0.0
+      ports:
+        - containerPort: 8080
+      envFrom:
+        - configMapRef:
+            name: muffin-config
+        - secretRef:
+            name: muffin-secrets
