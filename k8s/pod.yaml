@@ -15,3 +15,16 @@ spec:
             name: muffin-config
         - secretRef:
             name: muffin-secrets
+
+
+#      env:
+#        - name: SPRING_DATASOURCE_URL
+#          value: "jdbc:postgresql://192.168.65.254:10100/muffin_wallet"
+#        - name: SERVER_PORT
+#          value: "8080"
+#        - name: SPRINGDOC_SWAGGER_UI_USE_ROOT_PATH
+#          value: "true"
+#        - name: SPRING_PROFILES_ACTIVE
+#          value: "prod"
+#        - name: SPRING_JACKSON_PROPERTY_NAMING_STRATEGY
+#          value: "SNAKE_CASE"
