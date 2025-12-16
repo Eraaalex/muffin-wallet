@@ -21,6 +21,11 @@ labels:
   app: muffin-wallet
 
 dbPassword: "muffin-wallet"
+db:
+  host: "external-postgres"
+  ip: "240.0.0.1"
+
+enableProbers: "true"
 
 replicaCount: 3
 

@@ -12,15 +12,15 @@ spec:
   template:
     metadata:
       annotations:
-        sidecar.istio.io/rewriteAppHTTPProbers: "false"
+        sidecar.istio.io/rewriteAppHTTPProbers: {{ .Values.enableProbers | quote }}
       labels:
         app: muffin-wallet
     spec:
       serviceAccountName: muffin-wallet
       hostAliases:
-        - ip: "240.0.0.1"
+        - ip: {{ .Values.db.ip }}
           hostnames:
-            - "external-postgres"
+            - {{ .Values.db.host }}
       volumes:
         - name: application-config-volume
           configMap:
@@ -39,12 +39,21 @@ spec:
                 name: {{ .Values.secretName }}
             - configMapRef:
                 name: {{ .Values.envConfigMapName }}
+          startupProbe:
+            httpGet:
+              path: /actuator/health/readiness
+              port: {{ .Values.service.targetPort }}
+            periodSeconds: 5
+            timeoutSeconds: 2
+            failureThreshold: 40
           livenessProbe:
             httpGet:
               path: /actuator/health/liveness
               port: {{ .Values.service.targetPort }}
             initialDelaySeconds: 30
-            periodSeconds: 5
+            periodSeconds: 10
+            timeoutSeconds: 2
+            failureThreshold: 3
           readinessProbe:
             httpGet:
               path: /actuator/health/readiness
