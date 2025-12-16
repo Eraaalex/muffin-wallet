@@ -1,0 +1,22 @@
+apiVersion: networking.istio.io/v1beta1
+kind: ServiceEntry
+metadata:
+  name: external-postgres
+  namespace: default
+spec:
+  hosts:
+    - external-postgres
+  location: MESH_EXTERNAL
+  ports:
+    - number: 10100
+      name: tcp-postgres
+      protocol: TCP
+  resolution: STATIC
+  # VIP внутри mesh: приложение будет подключаться к нему,
+  # а Envoy будет маршрутизировать на реальный $hostIp:10100
+  addresses:
+    - 240.0.0.1/32
+  endpoints:
+    - address: 192.168.65.254
+      ports:
+        tcp-postgres: 10100

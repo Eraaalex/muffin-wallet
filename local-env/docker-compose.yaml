@@ -2,7 +2,7 @@ services:
   postgres:
     image: postgres
     ports:
-      - 10100:5432
+      - "10100:5432"
     environment:
       - POSTGRES_USER=muffin-wallet
       - POSTGRES_PASSWORD=muffin-wallet
@@ -10,23 +10,8 @@ services:
       - LANG=en_US.UTF-8
       - LC_ALL=en_US.UTF-8
     volumes:
-      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
-#    networks:
-#      - local-env_default
-#
-#  app:
-#    image: eralex/muffin-wallet:1.0.0
-#    container_name: muffin-app
-#    depends_on:
-#      - postgres
-#    networks:
-#      - local-env_default
-#    ports:
-#      - "8080:8080"
-#    environment:
-#      SPRING_DATASOURCE_URL: "jdbc:postgresql://postgres:5432/muffin_wallet"
-#      SPRING_DATASOURCE_USERNAME: "muffin-wallet"
-#      SPRING_DATASOURCE_PASSWORD: "muffin-wallet"
-#      SERVER_PORT: "8080"
-#networks:
-#  local-env_default:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+
+volumes:
+  postgres_data:
