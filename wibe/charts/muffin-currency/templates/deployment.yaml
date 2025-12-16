@@ -14,6 +14,7 @@ spec:
       labels:
         {{- include "muffin.selectorLabels" . | nindent 8 }}
     spec:
+      serviceAccountName: muffin-currency
       containers:
         - name: {{ include "muffin.name" . }}
           image: {{ .Values.image.repository }}:{{ .Values.image.tag }}

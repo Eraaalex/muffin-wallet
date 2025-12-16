@@ -16,11 +16,11 @@ spec:
       labels:
         app: muffin-wallet
     spec:
+      serviceAccountName: muffin-wallet
       hostAliases:
         - ip: "240.0.0.1"
           hostnames:
             - "external-postgres"
-
       volumes:
         - name: application-config-volume
           configMap:
