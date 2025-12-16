@@ -5,7 +5,7 @@ metadata:
   namespace: default
 spec:
   selector:
-    istio: ingressgateway   # это label у istio-ingressgateway в istio-system
+    istio: ingressgateway
   servers:
     - port:
         number: 80

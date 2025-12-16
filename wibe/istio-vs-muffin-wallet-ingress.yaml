@@ -16,4 +16,4 @@ spec:
         - destination:
             host: muffin-wallet.default.svc.cluster.local
             port:
-              number: 80   # Service порт muffin-wallet (у тебя он 80 -> targetPort 8081)
+              number: 80
