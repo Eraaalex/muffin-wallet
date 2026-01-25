@@ -60,3 +60,4 @@ spec:
               port: {{ .Values.service.targetPort }}
             initialDelaySeconds: 5
             periodSeconds: 10
+

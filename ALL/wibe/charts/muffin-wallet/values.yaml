@@ -23,7 +23,7 @@ labels:
 dbPassword: "muffin-wallet"
 db:
   host: "external-postgres"
-  ip: "240.0.0.1"
+  ip: "192.168.65.254"
 
 enableProbers: "true"
 
@@ -44,9 +44,17 @@ config:
     endpoints:
       web:
         exposure:
-          include: health, info
+          include: health, info, prometheus, metrics
     endpoint:
       health:
         probes:
           enabled: true
         show-details: always
+      prometheus:
+        enabled: true
+    metrics:
+      tags:
+        application: muffin-wallet
+      distribution:
+        percentiles-histogram:
+          http.server.requests: true
