@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3bde59da-beb0-4ade-89b8-db3a1a9e31ac" name="Changes" comment="norm">
+      <change afterPath="$PROJECT_DIR$/ALL/charts/muffin-wallet/img.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ALL/charts/muffin-wallet/img_1.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/k8s/configmap.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/k8s/deployment.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/k8s/ingress.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/k8s/pod.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/k8s/replicaset.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/k8s/secret.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/k8s/service-nodeport.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/k8s/service.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/k8s/tls.crt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/k8s/tls.key" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/authpolicy.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/charts/muffin-currency/Chart.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/muffin-currency/Chart.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/charts/muffin-currency/original/deployment.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/muffin-currency/original/deployment.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/charts/muffin-currency/templates/_helpers.tpl" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/muffin-currency/templates/_helpers.tpl" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/charts/muffin-currency/templates/deployment.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/muffin-currency/templates/deployment.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/charts/muffin-currency/templates/service.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/muffin-currency/templates/service.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/charts/muffin-currency/values.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/muffin-currency/values.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/charts/muffin-wallet/Chart.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/muffin-wallet/Chart.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/charts/muffin-wallet/templates/_helpers.tpl" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/muffin-wallet/templates/_helpers.tpl" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/charts/muffin-wallet/templates/configmap.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/muffin-wallet/templates/configmap.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/charts/muffin-wallet/templates/configmap_env.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/muffin-wallet/templates/configmap_env.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/charts/muffin-wallet/templates/deployment.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/muffin-wallet/templates/deployment.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/charts/muffin-wallet/templates/ingress.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/muffin-wallet/templates/ingress.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/charts/muffin-wallet/templates/secret.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/muffin-wallet/templates/secret.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/charts/muffin-wallet/templates/service.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/muffin-wallet/templates/service.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/charts/muffin-wallet/templates/servicemonitor.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/muffin-wallet/templates/servicemonitor.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/charts/muffin-wallet/values.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/muffin-wallet/values.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/destination-rules.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/external-postgres-svc.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/external-postgres-svc.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/helmfile.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/helmfile.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/istio-gateway-muffin-wallet.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/istio-se-postgres.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/istio-vs-muffin-currency.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/istio-vs-muffin-wallet-ingress.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/local-env/docker-compose.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/local-env/docker-compose.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/local-env/init.sql" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/local-env/init.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/peerauth.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/prom-ingress.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/prom-ingress.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/prom-values.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/prom-values.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/restrict-sidecar.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/service-accounts.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ALL/charts/service-accounts.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ALL/wibe/telemetry.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Dockerfile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/doc/er.puml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/doc/sequence.puml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker-compose.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-api/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-api/src/main/resources/static/openapi/muffin-wallet-api-v1.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-data-api/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-data-api/src/main/java/ru/hse/muffin/wallet/data/api/MuffinTransactionRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-data-api/src/main/java/ru/hse/muffin/wallet/data/api/MuffinWalletRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-data-api/src/main/java/ru/hse/muffin/wallet/data/api/dto/MuffinTransaction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-data-api/src/main/java/ru/hse/muffin/wallet/data/api/dto/MuffinWallet.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-data/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-data/src/main/java/ru/hse/muffin/wallet/data/config/DataConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-data/src/main/java/ru/hse/muffin/wallet/data/repository/DefaultMuffinTransactionRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-data/src/main/java/ru/hse/muffin/wallet/data/repository/DefaultMuffinWalletRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-data/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-data/src/main/resources/db/changelog/1.0.0/changelog.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-data/src/main/resources/db/changelog/1.0.0/muffin_transaction.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-data/src/main/resources/db/changelog/1.0.0/muffin_wallet.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-data/src/main/resources/db/changelog/db.changelog-master.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-server/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-server/src/main/java/ru/hse/muffin/wallet/server/MuffinWalletApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-server/src/main/java/ru/hse/muffin/wallet/server/controller/MuffinWalletController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-server/src/main/java/ru/hse/muffin/wallet/server/dto/MuffinTransaction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-server/src/main/java/ru/hse/muffin/wallet/server/dto/MuffinWallet.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-server/src/main/java/ru/hse/muffin/wallet/server/exception/MuffinWalletNotFoundException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-server/src/main/java/ru/hse/muffin/wallet/server/mapper/MuffinWalletMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-server/src/main/java/ru/hse/muffin/wallet/server/service/DefaultMuffinWalletService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-server/src/main/java/ru/hse/muffin/wallet/server/service/MuffinWalletService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-server/src/main/resources/application-localhost.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-server/src/main/resources/application.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-server/src/test/java/ru/hse/muffin/wallet/server/bdd/CucumberIntegrationTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-server/src/test/java/ru/hse/muffin/wallet/server/bdd/glue/CucumberSpringTestBase.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-server/src/test/java/ru/hse/muffin/wallet/server/bdd/glue/etc/CucumberParameterTypes.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-server/src/test/java/ru/hse/muffin/wallet/server/bdd/glue/step/MockMvcStepDefinition.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-server/src/test/java/ru/hse/muffin/wallet/server/bdd/glue/step/MuffinWalletRepositoryStepDefinition.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet-server/src/test/resources/features/muffin_wallet_single_reuest.feature" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/muffin-wallet/all.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/settings.gradle" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Eraaalex&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Eraaalex/muffin-wallet.git&quot;,
+    &quot;accountId&quot;: &quot;94c98fca-6d87-4f76-ae10-ecaed194878b&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="33yWEY44w6f2epoqkEGDbsMhrYx" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.Download Sources.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;small__hw__25.01&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Eraaa/IdeaProjects/muffin-wallet/wibe&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Eraaa\IdeaProjects\muffin-wallet\wibe" />
+      <recent name="C:\Users\Eraaa\IdeaProjects\muffin-wallet\asanek" />
+      <recent name="C:\Users\Eraaa\IdeaProjects\muffin-wallet" />
+      <recent name="C:\Users\Eraaa\IdeaProjects\muffin-wallet\k8s" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Eraaa\IdeaProjects\muffin-wallet" />
+      <recent name="C:\Users\Eraaa\IdeaProjects\muffin-wallet\ALL\charts" />
+      <recent name="C:\Users\Eraaa\IdeaProjects\muffin-wallet\ALL" />
+      <recent name="C:\Users\Eraaa\IdeaProjects\muffin-wallet\wibe\charts\muffin-wallet\templates" />
+      <recent name="C:\Users\Eraaa\IdeaProjects\muffin-wallet\wibe" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3bde59da-beb0-4ade-89b8-db3a1a9e31ac" name="Changes" comment="" />
+      <created>1760289681104</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1760289681104</updated>
+    </task>
+    <task id="LOCAL-00001" summary="big hw">
+      <option name="closed" value="true" />
+      <created>1763312945771</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1763312945771</updated>
+    </task>
+    <task id="LOCAL-00002" summary="1">
+      <option name="closed" value="true" />
+      <created>1765821507684</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1765821507684</updated>
+    </task>
+    <task id="LOCAL-00003" summary="2">
+      <option name="closed" value="true" />
+      <created>1765913151418</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1765913151418</updated>
+    </task>
+    <task id="LOCAL-00004" summary="3">
+      <option name="closed" value="true" />
+      <created>1765913946637</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1765913946637</updated>
+    </task>
+    <task id="LOCAL-00005" summary="big_hw_2">
+      <option name="closed" value="true" />
+      <created>1765914007506</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1765914007506</updated>
+    </task>
+    <task id="LOCAL-00006" summary="big_hw_2">
+      <option name="closed" value="true" />
+      <created>1765914383127</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1765914383127</updated>
+    </task>
+    <task id="LOCAL-00007" summary="2">
+      <option name="closed" value="true" />
+      <created>1765915002194</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1765915002194</updated>
+    </task>
+    <task id="LOCAL-00008" summary="3">
+      <option name="closed" value="true" />
+      <created>1765918354578</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1765918354578</updated>
+    </task>
+    <task id="LOCAL-00009" summary="bin">
+      <option name="closed" value="true" />
+      <created>1765981880765</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1765981880765</updated>
+    </task>
+    <task id="LOCAL-00010" summary="bin">
+      <option name="closed" value="true" />
+      <created>1765991141428</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1765991141428</updated>
+    </task>
+    <task id="LOCAL-00011" summary="tmp">
+      <option name="closed" value="true" />
+      <created>1769272613108</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1769272613108</updated>
+    </task>
+    <task id="LOCAL-00012" summary="tmp">
+      <option name="closed" value="true" />
+      <created>1769297958813</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1769297958813</updated>
+    </task>
+    <task id="LOCAL-00013" summary="tmp">
+      <option name="closed" value="true" />
+      <created>1769300301739</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1769300301739</updated>
+    </task>
+    <task id="LOCAL-00014" summary="norm">
+      <option name="closed" value="true" />
+      <created>1769301016514</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1769301016514</updated>
+    </task>
+    <task id="LOCAL-00015" summary="norm">
+      <option name="closed" value="true" />
+      <created>1769338313411</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1769338313411</updated>
+    </task>
+    <task id="LOCAL-00016" summary="norm">
+      <option name="closed" value="true" />
+      <created>1769338334825</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1769338334825</updated>
+    </task>
+    <option name="localTasksCounter" value="17" />
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="big hw" />
+    <MESSAGE value="1" />
+    <MESSAGE value="big_hw_2" />
+    <MESSAGE value="2" />
+    <MESSAGE value="3" />
+    <MESSAGE value="bin" />
+    <MESSAGE value="tmp" />
+    <MESSAGE value="norm" />
+    <option name="LAST_COMMIT_MESSAGE" value="norm" />
+  </component>
+</project>
