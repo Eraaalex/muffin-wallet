@@ -4,3 +4,7 @@ metadata:
   name: {{ .Values.envConfigMapName }}   # muffin-wallet-env
 data:
   JDK_JAVA_OPTIONS: "-Dspring.config.additional-location=/app/config/application.yaml"
+  MANAGEMENT_ENDPOINTS_WEB_EXPOSURE_INCLUDE: "health,info,prometheus,metrics"
+  MANAGEMENT_ENDPOINT_PROMETHEUS_ENABLED: "true"
+  MANAGEMENT_ENDPOINT_METRICS_ENABLED: "true"
+
