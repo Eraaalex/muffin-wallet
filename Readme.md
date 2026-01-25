@@ -27,7 +27,7 @@ kubectl get crd
 Открыть Prometheus через ingress:
 
 ```bash
-cd ../ALL/local-env
+cd ../ALL/charts
 kubectl apply -f prom-ingress.yaml
 kubectl get ingress -n metrics
 ```
@@ -43,7 +43,6 @@ kubectl get svc
 kubectl get ingress
 kubectl get deploy muffin-wallet -o wide
 ```
-
 
 ## PromQL-запросы
 
