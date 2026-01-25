@@ -96,13 +96,13 @@ sum(rate(http_server_requests_seconds_count{application="muffin-wallet",uri!~".*
 
 ```promql
 sum(hikaricp_connections_active{application="muffin-wallet"})
-
+/
 sum by (pod) (hikaricp_connections_active{application="muffin-wallet"})
 ```
 
 ---
 
-## 8) Проверка работоспособности и корректности изменения метрик
+## Проверка работоспособности и корректности изменения метрик
 
 Сбор с 3 реплик
 
