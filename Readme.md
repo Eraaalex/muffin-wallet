@@ -2,6 +2,12 @@
 
 ## Запуск
 
+```
+minikube start
+minikube addons enable ingress # чтобы работал ingress
+minikube tunnel # чтобы работал ingress
+```
+
 ### Запуск бд вне кластера из папки local-env
 
 ```bash
@@ -60,12 +66,30 @@ rate(http_server_requests_seconds_count{application="muffin-wallet", uri!~".*(ac
 sum(logback_events_total{application="muffin-wallet", level="error"})
 ```
 
+Процент ошибок:
+```
+100 * (
+sum(rate(http_server_requests_seconds_count{application="muffin-wallet",status=~"5..",uri!~".*(actuator|swagger).*"}[5m]))
+/
+sum(rate(http_server_requests_seconds_count{application="muffin-wallet",uri!~".*(actuator|swagger).*"}[5m]))
+)
+```
+
+
 ### 99-й персентиль времени ответа HTTP
 
 ```promql
 histogram_quantile(0.99,
   sum by (le, method, uri) (rate(http_server_requests_seconds_bucket{application="muffin-wallet", uri!~".*(actuator|swagger).*"}[5m]))
 )
+```
+
+Среднее время ответа: 
+
+```
+sum(rate(http_server_requests_seconds_sum{application="muffin-wallet",uri!~".*(actuator|swagger).*"}[5m]))
+/
+sum(rate(http_server_requests_seconds_count{application="muffin-wallet",uri!~".*(actuator|swagger).*"}[5m]))
 ```
 
 ### Количество активных соединений к PostgreSQL
@@ -87,6 +111,14 @@ sum by (pod) (hikaricp_connections_active{application="muffin-wallet"})
 Изменение метрики RPS после вызовов GET метода
 
 ![img_1.png](img_1.png)
+
+Инструкция: 
+
+1) Поотправлять запросы с корректными данными
+2) чтобы получить 5хх отправить запрос с некорректным типом на /muffin-wallet/transatrion с кошельком имеющим невекрный type.
+3) Можно открыть http://muffin-wallet.com/actuator/prometheus и посмотреть что там изменились значения метрик
+   http_server_requests_seconds_count, если отправляли ошибочные запросы то logback_events_total{application="muffin-wallet",level="error"} будет >=1.0
+4) Еще вариант проверки отправить pql запросы выше по адресу http://prometheus.local/query
 
 
 ## Файлы
