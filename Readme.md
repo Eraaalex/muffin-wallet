@@ -62,5 +62,3 @@ kubectl apply -f observability/grafana-ingress.yaml
 ### Файлы
 
 в папке ALL/observability
-
-так же 
