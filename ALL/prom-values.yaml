@@ -11,3 +11,17 @@ prometheus:
       - prometheus.local
     paths:
       - /
+grafana:
+  enabled: true
+  additionalDataSources:
+    - name: Loki
+      type: loki
+      url: http://loki:3100
+      access: proxy
+      isDefault: false
+  ingress:
+    enabled: true
+    ingressClassName: nginx
+    hosts:
+      - grafana.local
+    path: /

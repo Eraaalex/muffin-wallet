@@ -1,4 +1,4 @@
-# ДЗ Prometheus: muffin-wallet (minikube)
+# ДЗ
 
 ## Запуск
 
@@ -15,129 +15,52 @@ docker-compose up -d
 ```
 
 
-### Prometheus Operator
+### 
+Запуск приложений в папке ALL
+```
+helmfile sync
+```
+Запуск графаны, зипкина и локи
 
-```bash
-helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
+```
+helm repo add grafana https://grafana.github.io/helm-charts
 helm repo update
-kubectl create ns metrics
-helm upgrade --install prom prometheus-community/kube-prometheus-stack \
-  -n metrics \
-  -f prom-values.yaml
-  
-#Проверка
-kubectl get pods -n metrics
-kubectl get crd
+
+helm upgrade --install loki grafana/loki -n metrics -f observability/loki-values.yaml
+helm upgrade --install promtail grafana/promtail -n metrics -f observability/promtail-values.yaml
+
+kubectl apply -f observability/zipkin.yaml
 ```
 
-Открыть Prometheus через ingress:
-
-```bash
-cd ../ALL/charts
-kubectl apply -f prom-ingress.yaml
-kubectl get ingress -n metrics
-```
-
-### Развёртывание muffin-wallet (и muffin-currency) через helmfile
-
-```bash
-kubectl apply -f service-accounts.yaml
-helmfile -f helmfile.yaml apply
-# Проверки: 
-kubectl get pods
-kubectl get svc
-kubectl get ingress
-kubectl get deploy muffin-wallet -o wide
-```
-
-## PromQL-запросы
-
-### Количество запросов в секунду по каждому методу REST API
-
-```promql
-sum by (method, uri) (
-rate(http_server_requests_seconds_count{application="muffin-wallet", uri!~".*(actuator|swagger-ui).*"}[1m])
-)
-```
-
-### Количество ошибок в логах приложения
-
-```promql
-sum(logback_events_total{application="muffin-wallet", level="error"})
-```
-
-Процент ошибок:
-```
-100 * (
-sum(rate(http_server_requests_seconds_count{application="muffin-wallet",status=~"5..",uri!~".*(actuator|swagger).*"}[5m]))
-/
-sum(rate(http_server_requests_seconds_count{application="muffin-wallet",uri!~".*(actuator|swagger).*"}[5m]))
-)
-```
-
-
-### 99-й персентиль времени ответа HTTP
-
-```promql
-histogram_quantile(0.99,
-  sum by (le, method, uri) (rate(http_server_requests_seconds_bucket{application="muffin-wallet", uri!~".*(actuator|swagger).*"}[5m]))
-)
-```
-
-Среднее время ответа: 
+Ингрессы: 
 
 ```
-sum(rate(http_server_requests_seconds_sum{application="muffin-wallet",uri!~".*(actuator|swagger).*"}[5m]))
-/
-sum(rate(http_server_requests_seconds_count{application="muffin-wallet",uri!~".*(actuator|swagger).*"}[5m]))
-```
+kubectl apply -f observability/loki-ingress.yaml
+kubectl apply -f observability/grafana-ingress.yaml
 
-### Количество активных соединений к PostgreSQL
-
-```promql
-sum(hikaricp_connections_active{application="muffin-wallet"})
-/
-sum by (pod) (hikaricp_connections_active{application="muffin-wallet"})
 ```
 
 ---
 
-## Проверка работоспособности и корректности изменения метрик
-
-Сбор с 3 реплик
-
-![img.png](img.png)
-
-Изменение метрики RPS после вызовов GET метода
-
-![img_1.png](img_1.png)
+## Проверка работоспособности
 
 Инструкция: 
 
 1) Поотправлять запросы с корректными данными
 2) чтобы получить 5хх отправить запрос с некорректным типом на /muffin-wallet/transatrion с кошельком имеющим невекрный type.
-3) Можно открыть http://muffin-wallet.com/actuator/prometheus и посмотреть что там изменились значения метрик
-   http_server_requests_seconds_count, если отправляли ошибочные запросы то logback_events_total{application="muffin-wallet",level="error"} будет >=1.0
-4) Еще вариант проверки отправить pql запросы выше по адресу http://prometheus.local/query
+3) Можно открыть http://loki.local/loki/api/v1/label/traceId/values и посмотреть что там теперь есть значения трейсов
+3) Можно открыть http://loki.local/loki/api/v1/label/logLevel/values и посмотреть что там теперь есть значения уровней лога
+4) Еще в локи можно глянуть что то типо http://loki.local/loki/api/v1/query_range?query=%7Bfilename%3D~%22%2Fvar%2Flog%2Fpods%2Fdefault_muffin-wallet.*%22%7D&limit=4999
+- это покажет собираемые логи
+5) В графане открываем http://grafana.local/ логинимся, и либо сами вбиваем просто в дашборд 
+`{namespace="default", logLevel="ERROR", traceId="<можно взять из http://loki.local/loki/api/v1/label/traceId/values>"}`
+Либо втавляем дашборд из файла `ALL/observability/grafana-log-dashboard.json`
 
+6) Для трейсов открываем http://zipkin.local и можно по такому же traceId из локи найти трейс, в случае транзакционного запроса
+будет отображен вызов muffin-currency
+   
+### Файлы
 
-## Файлы
+в папке ALL/observability
 
-1) Для приложения
-
-- service-accounts.yaml
-- helmfile.yaml
-
-Директории muffin-wallet/ и muffin-currency/
-
-- templates/deployment.yaml
-- templates/service.yaml
-- templates/ingress.yaml
-- templates/configmap*.yaml
-- templates/servicemonitor.yaml
-- values.yaml, Chart.yaml
-
-4) Для Prometheus Operator
-
-- prom-values.yaml
-- prom-ingress.yaml
+так же 

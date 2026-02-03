@@ -1,0 +1,37 @@
+repositories:
+  - name: grafana
+    url: https://grafana.github.io/helm-charts
+  - name: prometheus-community
+    url: https://prometheus-community.github.io/helm-charts
+releases:
+  - name: muffin-currency
+    namespace: default
+    chart: ./charts/muffin-currency
+    values:
+      - ./charts/muffin-currency/values.yaml
+
+  - name: muffin-wallet
+    namespace: default
+    chart: ./charts/muffin-wallet
+    needs:
+      - default/muffin-currency
+    values:
+      - ./charts/muffin-wallet/values.yaml
+
+  - name: prom
+    namespace: metrics
+    chart: prometheus-community/kube-prometheus-stack
+    values:
+      - ./prom-values.yaml
+
+  - name: loki
+    namespace: metrics
+    chart: grafana/loki
+    values:
+      - ./observability/loki-values.yaml
+
+  - name: promtail
+    namespace: metrics
+    chart: grafana/promtail
+    values:
+      - ./observability/promtail-values.yaml

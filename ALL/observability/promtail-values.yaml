@@ -1,0 +1,35 @@
+config:
+  clients:
+    - url: http://loki:3100/loki/api/v1/push
+
+  snippets:
+    scrapeConfigs: |
+      - job_name: podlogs
+        kubernetes_sd_configs:
+          role: pod
+        static_configs:
+          - targets: [localhost]
+            labels:
+              job: podlogs
+              __path__: /var/log/pods/*/*/*.log
+
+        pipeline_stages:
+          - regex:
+              source: filename
+              expression: '^/var/log/pods/(?P<namespace>[^_]+)_(?P<pod>[^_]+)_[^/]+/(?P<container>[^/]+)/.*$'
+          - labels:
+              namespace:
+              pod:
+              container:
+          - json:
+              expressions:
+                msg: log
+          - output:
+              source: msg
+          # 2026-... INFO [trace=,span=] 
+          - regex:
+              expression: '^\d{4}-\d{2}-\d{2}T\S+\s+(?P<logLevel>TRACE|DEBUG|INFO|WARN|ERROR)\s+\[trace=(?P<traceId>[a-f0-9]{16,32}),span=(?P<spanId>[a-f0-9]{16,32})\]'
+          - labels:
+              traceId:
+              spanId:
+              logLevel:

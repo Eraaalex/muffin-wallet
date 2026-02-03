@@ -3,7 +3,7 @@ kind: ServiceMonitor
 metadata:
   name: muffin-wallet
   labels:
-    release: kps
+    release: prom
 spec:
   namespaceSelector:
     matchNames:

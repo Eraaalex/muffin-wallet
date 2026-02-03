@@ -7,4 +7,5 @@ data:
   MANAGEMENT_ENDPOINTS_WEB_EXPOSURE_INCLUDE: "health,info,prometheus,metrics"
   MANAGEMENT_ENDPOINT_PROMETHEUS_ENABLED: "true"
   MANAGEMENT_ENDPOINT_METRICS_ENABLED: "true"
+  LOGGING_PATTERN_CONSOLE: '%d{yyyy-MM-dd''T''HH:mm:ss.SSSXXX} %5p [trace=%X{traceId:-},span=%X{spanId:-}] %logger{36} : %msg%n'
 
